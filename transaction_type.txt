@@ -1,0 +1,14 @@
+deposit
+withdrawal
+transfer
+card_payment
+fee 
+interest_credit 
+refund
+loan_payment
+payment
+direct_debit
+standing_order
+cash_deposit
+cash_withdrawal
+

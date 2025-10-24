@@ -1,0 +1,6 @@
+single
+married
+divorced
+widowed
+separated
+domestic_partnership

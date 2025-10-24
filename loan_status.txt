@@ -1,0 +1,8 @@
+pending	
+approved	
+active 
+paid_off 
+overdue 
+defaulted
+canceled 
+rescheduled 

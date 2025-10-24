@@ -1,0 +1,7 @@
+debit
+credit
+virtual
+business
+student
+gold
+classic

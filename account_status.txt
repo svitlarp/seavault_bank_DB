@@ -1,0 +1,8 @@
+active	
+inactive	
+frozen	
+closed	
+pending	
+suspended	
+overdrawn	
+blocked
